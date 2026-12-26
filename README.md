@@ -27,10 +27,10 @@
       <p><i>"This user is very sensitive and cries frequently, please be gentle with them... 🎀✨"</i></p>
       
       <ul>
-        <li>🎀 <b>Tên / Nickname:</b> DyuX / DyuX-Vip88</li>
+        <li>🎀 <b>D O A N H / DYU :3 :</b> DyuX / DyuX-Vip88</li>
         <li>🎂 <b>Vibe:</b> Cutecore, pastel pink, soft anime & fluffy dreams</li>
         <li>🌸 <b>Thích nhất:</b> Hello Kitty, mèo con, kẹo ngọt 🍬 và đồ decor màu hồng</li>
-        <li>🎮 <b>Sở thích:</b> Cày game chill, nghe nhạc anime, trang trí profile</li>
+        <li>🎮 <b>Sở thích:</b> Cày game chill, nghe nhạc anime, trang trí , vẽ profile</li>
         <li>💌 <i>"Mọi người ghé qua xin hãy để lại một nút follow ngọt ngào nhé! (*＾▽＾)b"</i></li>
       </ul>
     </td>
@@ -40,7 +40,7 @@
         <p>🍭 <b>Game:</b> Genshin Impact, Minecraft, Roblox, Otome, Animal Crossing</p>
         <p>🎵 <b>Music:</b> J-Pop, Lofi Cute, Kawaii Future Bass</p>
         <p>🐱 <b>Characters:</b> Hello Kitty, My Melody, Kuromi, Cinnamoroll</p>
-        <p>💤 <b>Status:</b> <i>🌸 Chilling in my pink cozy room... 🌸</i></p>
+        <p>💤 <b>Status:</b> <i>🌸 Chilling in my room......LAZY~🌸</i></p>
       </div>
     </td>
   </tr>
