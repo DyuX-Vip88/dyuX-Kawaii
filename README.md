@@ -37,7 +37,7 @@
     <td width="50%" valign="top" align="center">
       <div style="background: #FFF0F5; border: 2px dashed #FFB6C1; border-radius: 16px; padding: 15px; width: 85%;">
         <h4>🎀 𝓜𝔂 𝓕𝓪𝓿𝓸𝓻𝓲𝓽𝓮𝓼 🎀</h4>
-        <p>🍭 <b>Game:</b> Genshin Impact, Minecraft, Roblox, Otome, Animal Crossing</p>
+        <p>🍭 <b>Game:</b> Pony town ,  Minecraft, Roblox, Otome, Animal Crossing</p>
         <p>🎵 <b>Music:</b> J-Pop, Lofi Cute, Kawaii Future Bass</p>
         <p>🐱 <b>Characters:</b> Hello Kitty, My Melody, Kuromi, Cinnamoroll</p>
         <p>💤 <b>Status:</b> <i>🌸 Chilling in my room......LAZY~🌸</i></p>
